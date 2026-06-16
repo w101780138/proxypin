@@ -31,6 +31,10 @@
 
 **您的支持将用于项目的维护、功能开发和用户体验优化，非常感谢！**    
 
+## 构建
+
+- [Android 打包指南](docs/build-android.md) — 从源码构建 Android APK 的完整步骤，包含签名配置和常见问题处理。
+
 ## 下载地址
 
 国内下载： https://gitee.com/wanghongenpin/proxypin/releases
@@ -42,6 +46,13 @@ Android Google Play：https://play.google.com/store/apps/details?id=com.network.
 TG: https://t.me/proxypin_tg
 
 **接下来会持续完善功能和体验，UI优化。**
+
+## 更新记录
+
+### 2025-06-16
+- 新增上报服务器功能：支持将抓取的 HTTP 流量自动或手动上报到指定服务器，支持 gzip 压缩、分离上报（request/response 分开发送）、URL 匹配规则配置。
+
+
 
 <img alt="image"  width="580px" height="420px"  src="https://github.com/user-attachments/assets/80f30d64-f2b5-473c-98f5-bae50b309278">.<img alt="image"  height="500px" src="https://github.com/user-attachments/assets/3c5572b0-a9e5-497c-8b42-f935e836c164">
 

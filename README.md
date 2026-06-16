@@ -1,6 +1,7 @@
 # ProxyPin
 
 English | [中文](README_CN.md)
+
 ## Open source free traffic capture HTTP(S)，Support Windows、Mac、Android、IOS、Linux Full platform system
 
 You can use it to intercept, inspect & rewrite HTTP(S) traffic, Support capturing Flutter app traffic, ProxyPin is based on Flutter develop, and the UI is beautiful
@@ -31,6 +32,10 @@ If ProxyPin is helpful to you, you are welcome to support us in the following wa
 
 **Your support will be used for project maintenance, feature development, and user experience optimization. Thank you very much!**
 
+## Build
+
+- [Android Build Guide](docs/build-android.md) — Step-by-step instructions for building the Android APK from source, including signing setup and troubleshooting.
+
 ## Downloads
 
 Github Releases: https://github.com/wanghongenpin/proxypin/releases
@@ -42,5 +47,12 @@ Android Google Play：https://play.google.com/store/apps/details?id=com.network.
 TG: https://t.me/proxypin_en
 
 **We will continue to improve the features and experience, as well as optimize the UI.**
+
+## Changelog
+
+### 2025-06-16
+- Added Report Server feature: automatically or manually forward captured HTTP traffic to a configurable upstream server (supports gzip compression, split request/response reporting, URL pattern matching).
+
+
 
 <img alt="image"  width="580px" height="420px"  src="https://github.com/user-attachments/assets/6c1345ab-c95c-415d-ac59-470c764b59a2">.<img alt="image"  height="500px" src="https://github.com/user-attachments/assets/3c5572b0-a9e5-497c-8b42-f935e836c164">
