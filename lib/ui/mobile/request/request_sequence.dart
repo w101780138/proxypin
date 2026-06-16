@@ -17,6 +17,7 @@ import 'package:proxypin/ui/mobile/request/request.dart';
 import 'package:proxypin/utils/har.dart';
 import 'package:proxypin/utils/keyword_highlight.dart';
 import 'package:proxypin/utils/listenable_list.dart';
+import 'package:proxypin/utils/report_share.dart';
 
 import '../../../network/channel/host_port.dart' show ProxyInfo;
 import '../../../utils/lang.dart';
@@ -226,6 +227,7 @@ class RequestSequenceState extends State<RequestSequence> with AutomaticKeepAliv
               selectionController: selectionController,
               onRepeat: repeatSelected,
               onExport: exportSelected,
+              onSendToServer: sendToServerSelected,
               onDelete: deleteSelected),
         Expanded(
             child: Scrollbar(
@@ -253,7 +255,8 @@ class RequestSequenceState extends State<RequestSequence> with AutomaticKeepAliv
                           selectionHandlers: RequestSelectionHandlers(
                               onDeleteSelected: deleteSelected,
                               onExportSelected: exportSelected,
-                              onRepeatSelected: repeatSelected),
+                              onRepeatSelected: repeatSelected,
+                              onSendToServerSelected: sendToServerSelected),
                           onRemove: (item) {
                             setState(() {
                               view.remove(item);
@@ -300,6 +303,15 @@ class RequestSequenceState extends State<RequestSequence> with AutomaticKeepAliv
     }
 
     _repeatRequests(selected);
+  }
+
+  void sendToServerSelected() {
+    final selected = selectedRequests();
+    if (selected.isEmpty) {
+      return;
+    }
+
+    showSendToServerSheet(context, selected);
   }
 
   Future<void> _doExport(String fileName, List<HttpRequest> requests) async {

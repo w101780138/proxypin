@@ -8,8 +8,15 @@ class SelectionActionBar extends StatelessWidget {
   final VoidCallback? onRepeat;
   final VoidCallback? onExport;
   final VoidCallback? onDelete;
+  final VoidCallback? onSendToServer;
 
-  const SelectionActionBar({super.key, required this.selectionController, this.onRepeat, this.onExport, this.onDelete});
+  const SelectionActionBar(
+      {super.key,
+      required this.selectionController,
+      this.onRepeat,
+      this.onExport,
+      this.onDelete,
+      this.onSendToServer});
 
   @override
   Widget build(BuildContext context) {
@@ -26,6 +33,11 @@ class SelectionActionBar extends StatelessWidget {
           if (onExport != null)
             IconButton(
                 onPressed: onExport, tooltip: localizations?.export, icon: const Icon(Icons.share_outlined, size: 18)),
+          if (onSendToServer != null)
+            IconButton(
+                onPressed: onSendToServer,
+                tooltip: localizations?.sendToServer,
+                icon: const Icon(Icons.cloud_upload_outlined, size: 18)),
           if (onDelete != null)
             IconButton(
                 onPressed: onDelete, tooltip: localizations?.delete, icon: const Icon(Icons.delete_outline, size: 18)),

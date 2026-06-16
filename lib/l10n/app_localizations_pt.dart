@@ -1116,6 +1116,24 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get view => 'View';
+
+  @override
+  String get sendToServer => 'Send to Server';
+
+  @override
+  String get sendToServerSuccess => 'Sent successfully';
+
+  @override
+  String get sendToServerFail => 'Send failed';
+
+  @override
+  String get sendToServerNoServers => 'No report servers configured. Go to Settings → Report Servers to add one.';
+
+  @override
+  String get sendToServerSending => 'Sending...';
+
+  @override
+  String get sendToServerSelectTitle => 'Select Report Server';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).

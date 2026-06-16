@@ -2259,6 +2259,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'View'**
   String get view;
+
+  /// No description provided for @sendToServer.
+  ///
+  /// In en, this message translates to:
+  /// **'Send to Server'**
+  String get sendToServer;
+
+  /// No description provided for @sendToServerSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Sent successfully'**
+  String get sendToServerSuccess;
+
+  /// No description provided for @sendToServerFail.
+  ///
+  /// In en, this message translates to:
+  /// **'Send failed'**
+  String get sendToServerFail;
+
+  /// No description provided for @sendToServerNoServers.
+  ///
+  /// In en, this message translates to:
+  /// **'No report servers configured. Go to Settings → Report Servers to add one.'**
+  String get sendToServerNoServers;
+
+  /// No description provided for @sendToServerSending.
+  ///
+  /// In en, this message translates to:
+  /// **'Sending...'**
+  String get sendToServerSending;
+
+  /// No description provided for @sendToServerSelectTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Select Report Server'**
+  String get sendToServerSelectTitle;
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {

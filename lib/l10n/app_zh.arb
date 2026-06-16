@@ -386,5 +386,12 @@
 
   "local": "本地",
   "remoteUrl": "远程URL",
-  "view": "查看"
+  "view": "查看",
+
+  "sendToServer": "发送到服务器",
+  "sendToServerSuccess": "发送成功",
+  "sendToServerFail": "发送失败",
+  "sendToServerNoServers": "暂未配置上报服务器，请前往 设置 → 上报服务器 添加。",
+  "sendToServerSending": "发送中...",
+  "sendToServerSelectTitle": "选择上报服务器"
 }

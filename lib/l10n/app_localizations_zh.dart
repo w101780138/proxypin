@@ -1102,6 +1102,24 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get view => '查看';
+
+  @override
+  String get sendToServer => '发送到服务器';
+
+  @override
+  String get sendToServerSuccess => '发送成功';
+
+  @override
+  String get sendToServerFail => '发送失败';
+
+  @override
+  String get sendToServerNoServers => '暂未配置上报服务器，请前往 设置 → 上报服务器 添加。';
+
+  @override
+  String get sendToServerSending => '发送中...';
+
+  @override
+  String get sendToServerSelectTitle => '选择上报服务器';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).

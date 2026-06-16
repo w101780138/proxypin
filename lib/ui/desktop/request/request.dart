@@ -563,12 +563,14 @@ class RequestSelectionHandlers {
   final VoidCallback? onDeleteSelected;
   final VoidCallback? onRepeatSelected;
   final VoidCallback? onExportSelected;
+  final VoidCallback? onSendToServerSelected;
 
   const RequestSelectionHandlers({
     this.onRangeSelection,
     this.onDeleteSelected,
     this.onRepeatSelected,
     this.onExportSelected,
+    this.onSendToServerSelected,
   });
 }
 

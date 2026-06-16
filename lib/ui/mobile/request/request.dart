@@ -43,6 +43,7 @@ import 'package:proxypin/utils/curl.dart';
 import 'package:proxypin/utils/keyword_highlight.dart';
 import 'package:proxypin/utils/lang.dart';
 import 'package:proxypin/utils/navigator.dart';
+import 'package:proxypin/utils/report_share.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 ///请求行
@@ -266,17 +267,23 @@ class RequestRowState extends State<RequestRow> {
                           label: localizations.repeat,
                           icon: Icons.delete_outline),
                     ),
-                    SizedBox(height: 1),
-                    Row(mainAxisAlignment: MainAxisAlignment.center, children: [
-                      itemButton(
+                    menuItem(
+                      left: itemButton(
+                          onPressed: () {
+                            widget.selectionHandlers.onSendToServerSelected?.call();
+                            Navigator.maybePop(availableContext);
+                          },
+                          label: localizations.sendToServer,
+                          icon: Icons.cloud_upload_outlined),
+                      right: itemButton(
                           onPressed: () {
                             widget.selectionHandlers.onDeleteSelected?.call();
                             Navigator.maybePop(availableContext);
                           },
                           label: localizations.delete,
                           icon: Icons.delete_outline),
-                      SizedBox(width: 15),
-                    ]),
+                    ),
+                    SizedBox(height: 4),
                   ]
                 : [
                     //复制url
@@ -404,16 +411,28 @@ class RequestRowState extends State<RequestRow> {
                               ? Icons.check_box_outlined
                               : Icons.check_box_outline_blank_outlined),
                     ),
-                    SizedBox(height: 1),
                     menuItem(
                       left: itemButton(
+                          onPressed: () async {
+                            Navigator.maybePop(availableContext);
+                            final ctx = getContext();
+                            if (ctx.mounted) {
+                              await showSendToServerSheet(ctx, [request]);
+                            }
+                          },
+                          label: localizations.sendToServer,
+                          icon: Icons.cloud_upload_outlined),
+                      right: itemButton(
                           onPressed: () {
                             widget.selectionController.toggle(request.requestId);
                             Navigator.maybePop(availableContext);
                           },
                           label: localizations.select,
                           icon: Icons.checklist_rtl_outlined),
-                      right: itemButton(
+                    ),
+                    SizedBox(height: 1),
+                    Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                      itemButton(
                           onPressed: () {
                             widget.onRemove?.call(request);
                             FlutterToastr.show(localizations.deleteSuccess, availableContext);
@@ -421,7 +440,8 @@ class RequestRowState extends State<RequestRow> {
                           },
                           label: localizations.delete,
                           icon: Icons.delete_outline),
-                    ),
+                      SizedBox(width: 15),
+                    ]),
                   ],
           )),
         ]).then((value) {

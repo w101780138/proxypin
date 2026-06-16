@@ -1111,4 +1111,22 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get view => 'Lihat';
+
+  @override
+  String get sendToServer => 'Send to Server';
+
+  @override
+  String get sendToServerSuccess => 'Sent successfully';
+
+  @override
+  String get sendToServerFail => 'Send failed';
+
+  @override
+  String get sendToServerNoServers => 'No report servers configured. Go to Settings → Report Servers to add one.';
+
+  @override
+  String get sendToServerSending => 'Sending...';
+
+  @override
+  String get sendToServerSelectTitle => 'Select Report Server';
 }

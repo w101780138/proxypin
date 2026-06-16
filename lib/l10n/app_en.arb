@@ -386,5 +386,12 @@
 
   "local": "Local",
   "remoteUrl": "Remote URL",
-  "view": "View"
+  "view": "View",
+
+  "sendToServer": "Send to Server",
+  "sendToServerSuccess": "Sent successfully",
+  "sendToServerFail": "Send failed",
+  "sendToServerNoServers": "No report servers configured. Go to Settings → Report Servers to add one.",
+  "sendToServerSending": "Sending...",
+  "sendToServerSelectTitle": "Select Report Server"
 }
